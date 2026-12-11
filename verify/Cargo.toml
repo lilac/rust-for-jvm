@@ -1,0 +1,11 @@
+[package]
+name = "verify"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# Only used to compile and run the tutorial's code blocks and to check the translation: `cargo test`
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+thiserror = "2"
+futures = "0.3"
